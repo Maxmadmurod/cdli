@@ -1,0 +1,8 @@
+[
+  {"id":"E01","name":"Kurtka","type":"Kiyim","size":"110 sm","condition":"Yaxshi","price":80000,"color":"mint"},
+  {"id":"E02","name":"Ko‘ylak","type":"Kiyim","size":"116 sm","condition":"Yaxshi","price":50000,"color":"lilac"},
+  {"id":"E03","name":"Krossovka","type":"Oyoq kiyim","size":"30-o‘lcham","condition":"Yaxshi","price":70000,"color":"sand"},
+  {"id":"E04","name":"Etik","type":"Oyoq kiyim","size":"28-o‘lcham","condition":"Qoniqarli","price":40000,"color":"peach"},
+  {"id":"E05","name":"Velosiped","type":"Anjom","size":"6–8 yosh","condition":"Yaxshi","price":350000,"color":"sky"},
+  {"id":"E06","name":"Samokat","type":"Anjom","size":"5–7 yosh","condition":"Yaxshi","price":200000,"color":"rose"}
+]
